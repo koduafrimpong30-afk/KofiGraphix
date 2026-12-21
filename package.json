@@ -1,0 +1,17 @@
+{
+  "name": "kofigraphix-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "KofiGraphix — one-page portfolio for Kofi Frimpong Kodua, Healthcare Creative Designer | PharmD Graduate.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "assets:stills": "python3 scripts/prepare-assets.py",
+    "assets:motion": "bash scripts/build-motion.sh"
+  },
+  "devDependencies": {
+    "vite": "^8.4.5"
+  }
+}
